@@ -1,0 +1,6 @@
+{
+  "name": "TutorConnect",
+  "description": "VIP Tuition Center & Verified Tutor Directory with Demo Booking, Real-Time Messaging, and Admin Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
